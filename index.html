@@ -14,7 +14,26 @@
       manifest.json provides metadata used when your web app is installed on a
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
     -->
-    <link rel="manifest" href="/manifest.json" />
+    <!-- Manifest is injected at runtime except in Codespaces preview to avoid auth redirects/CORS -->
+    <script>
+      (function () {
+        try {
+          const host = location.hostname || '';
+          const isCodespacesPreview = host.includes('app.github.dev') || host.includes('github.dev');
+          if (!isCodespacesPreview) {
+            const l = document.createElement('link');
+            l.rel = 'manifest';
+            l.href = '/manifest.json';
+            document.head.appendChild(l);
+          } else {
+            // Avoid requesting manifest in Codespaces preview (prevents redirect to pf-signin)
+            console.info('Manifest injection skipped in Codespaces preview to avoid auth redirect/CORS.');
+          }
+        } catch (e) {
+          console.warn('Manifest injection error', e);
+        }
+      })();
+    </script>
     <title>React App</title>
   </head>
   <body>
@@ -31,5 +50,5 @@
       To create a production bundle, use `npm run build` or `yarn build`.
     -->
   </body>
-  <script type="module" src="/src/index.jsx"></script>
+  <script type="module" src="/src/index.tsx"></script>
 </html>
