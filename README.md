@@ -1,70 +1,59 @@
-# GitHub Codespaces ♥️ React
+# React Codespace App 🚀
 
-Welcome to your shiny new Codespace running React! We've got everything fired up and running for you to explore React.
+Este proyecto es una adaptación del template oficial de React para Codespaces, configurado con **TypeScript**, **Tailwind CSS**, y animaciones mediante **Framer Motion**. Está listo para entrega de prueba técnica o como base de portafolio.
 
-You've got a blank canvas to work on from a git perspective as well. There's a single initial commit with the what you're seeing right now - where you go from here is up to you!
+## ✍️ Descripción
+Después de iniciar sesión con credenciales válidas (usuario: `admin`, contraseña: `1234`), el usuario accede a una lista paginada de álbumes obtenida desde la API pública [`https://jsonplaceholder.typicode.com/albums`](https://jsonplaceholder.typicode.com/albums). El componente de login valida entradas y muestra errores, y la tabla carga 10 registros por página con botón “Ver más”. Además incluye animaciones de transición entre pantallas, skeleton loaders y estilos modernos.
 
-Everything you do here is contained within this one codespace. There is no repository on GitHub yet. If and when you’re ready you can click "Publish Branch" and we’ll create your repository and push up your project. If you were just exploring then and have no further need for this code then you can simply delete your codespace and it's gone forever.
+## 🛠 Tecnologías
+- React + TypeScript  
+- Vite  
+- Tailwind CSS  
+- Framer Motion  
+- Alias de importación configurado para `@/…`
+- Componentes funcionales separados (`Login`, `Albums`)
 
-This project was bootstrapped for you with [Vite](https://vitejs.dev/).
+## 🚀 Instalación y uso
+# Clona el repositorio
+```bash
+git clone https://github.com/estebananot/codespaces-react.git
+cd codespaces-react
+```
+# Instala dependencias
+```bash
+npm install
+```
+# Inicia entorno de desarrollo
+```bash
+npm run dev
+```
 
-## Available Scripts
+Abre [http://localhost:3000](http://localhost:3000) (o el puerto indicado por Vite) para visualizar la aplicación.
 
-In the project directory, you can run:
+## 🧪 Credenciales de acceso
 
-### `npm start`
+* Usuario: `admin`
+* Contraseña: `1234`
 
-We've already run this for you in the `Codespaces: server` terminal window below. If you need to stop the server for any reason you can just run `npm start` again to bring it back online.
+## 🔍 Funcionalidades implementadas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000/](http://localhost:3000/) in the built-in Simple Browser (`Cmd/Ctrl + Shift + P > Simple Browser: Show`) to view your running application.
+* Formulario de login con validación de campos obligatorios
+* Estado de carga al procesar el login
+* Transiciones animadas entre login y dashboard con Framer Motion
+* Tabla de álbumes con paginación (“Ver más”)
+* Skeleton loader durante carga de datos
+* Configuración de alias `@` para imports desde `src`
+* Tailwind para estilos modernos y responsivos
 
-The page will reload automatically when you make changes.\
-You may also see any lint errors in the console.
+## ✅ Buenas prácticas
 
-### `npm test`
+* Uso de TypeScript para tipado estático
+* Archivos `.tsx` para componentes de React
+* Componentización clara y separada
+* Configuración funcional de Vite con soporte JSX
+* Estilos escalables con Tailwind
+* Animaciones suaves y feedback visual
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📝 Licencia
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-## Learn More
-
-You can learn more in the [Vite documentation](https://vitejs.dev/guide/).
-
-To learn Vitest, a Vite-native testing framework, go to [Vitest documentation](https://vitest.dev/guide/)
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://sambitsahoo.com/blog/vite-code-splitting-that-works.html](https://sambitsahoo.com/blog/vite-code-splitting-that-works.html)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer](https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf](https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf)
-
-### Advanced Configuration
-
-This section has moved here: [https://vitejs.dev/guide/build.html#advanced-base-options](https://vitejs.dev/guide/build.html#advanced-base-options)
-
-### Deployment
-
-This section has moved here: [https://vitejs.dev/guide/build.html](https://vitejs.dev/guide/build.html)
-
-### Troubleshooting
-
-This section has moved here: [https://vitejs.dev/guide/troubleshooting.html](https://vitejs.dev/guide/troubleshooting.html)
+Este proyecto usa la licencia MIT — ver archivo `LICENSE` para más detalles.
